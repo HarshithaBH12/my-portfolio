@@ -1,0 +1,275 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#050505;
+  color:white;
+  font-family:'Poppins',sans-serif;
+  overflow-x:hidden;
+}
+
+#root{
+  width:100%;
+}
+
+.projects{
+  padding:100px 80px;
+  text-align:center;
+}
+
+.projects h2{
+  font-size:60px;
+  color: #ff6fa5;
+  margin-bottom:50px;
+}
+
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:30px;
+}
+
+.project-card{
+  background:#1b1f38;
+  padding:30px;
+  border-radius:20px;
+  color:white;
+  transition:0.3s;
+  border:1px solid rgba(255,255,255,0.1);
+}
+
+.project-card:hover{
+  transform:translateY(-15px) scale(1.02);
+
+  box-shadow:
+  0 15px 40px rgba(255,77,77,0.2);
+
+  border-color:#ff4d4d;
+}
+.project-card h3{
+  color:#ff6fa5;
+  margin-bottom:15px;
+}
+
+/* EXPERIENCE */
+
+.experience {
+  padding: 100px 80px;
+  text-align: center;
+}
+
+.experience h2 {
+  font-size: 60px;
+  color: #ff6fa5;
+  margin-bottom: 60px;
+}
+
+.experience-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.experience-card {
+  width: 500px;
+  background: #1b1f38;
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: 0.3s;
+}
+
+.experience-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 0px 25px rgba(255,77,77,0.3);
+  border-color: #ff6fa5;
+}
+
+.experience-card h3 {
+  color: #ff6fa5;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.experience-card h4 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.experience-card p {
+  font-size: 1.4rem;
+  line-height: 1.8;
+  color: #d9d9d9;
+}
+
+/* ACHIEVEMENTS */
+
+.achievements{
+  min-height:100vh;
+  padding:100px 10%;
+  background:#000;
+  text-align:center;
+}
+
+.achievements h2{
+  font-size:4rem;
+  color:#ff6fa5;
+  margin-bottom:60px;
+}
+
+.achievements-container{
+  display:flex;
+  flex-direction:column;
+  gap:30px;
+}
+
+.achievement-card{
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+   background:#1d2248;
+  border-radius:30px;
+  padding:40px;
+  transition:0.3s ease;
+  border:2px solid transparent;
+}
+
+.achievement-card:hover{
+  border: 2px solid #ff5c9d;
+
+  box-shadow:
+    0 0 15px rgba(255,92,157,0.5),
+    0 0 30px rgba(255,92,157,0.2);
+
+  transform: translateY(-5px);
+}
+
+.achievement-card h3{
+  color:#ff6fa5;
+  font-size:1.8rem;
+  margin-bottom:15px;
+}
+
+.achievement-card p{
+  color:#d1d5db;
+  font-size:1.1rem;
+  line-height:1.8;
+}
+
+/* CERTIFICATIONS */
+
+.certifications {
+  padding: 100px 80px;
+  text-align: center;
+}
+
+.certifications h2 {
+  font-size: 60px;
+   color: #ff6fa5;
+  margin-bottom: 50px;
+}
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  gap: 25px;
+}
+
+.cert-card {
+  background: #1b1f38;
+  padding: 25px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: 0.3s;
+}
+
+.cert-card:hover {
+  transform: translateY(-8px);
+  border-color: #ff6fa5;
+}
+
+/* CONTACT */
+
+.contact{
+  padding:100px 10%;
+  text-align:center;
+}
+
+.contact h2{
+  font-size:4rem;
+  color:#ff5757;
+  margin-bottom:20px;
+}
+
+.contact p{
+  color:#d1d5db;
+  font-size:1.2rem;
+  margin-bottom:40px;
+}
+
+.contact-info{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.contact-info a{
+  text-decoration:none;
+  color:white;
+  background:#161b33;
+  padding:15px 25px;
+  border-radius:12px;
+  transition:0.3s ease;
+}
+
+.contact-info a:hover{
+  background:#ff5757;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  position:relative;
+  transition:0.3s ease;
+  font-weight:500;
+}
+
+.nav-links a::after{
+  content:"";
+  position:absolute;
+
+  left:0;
+  bottom:-6px;
+
+  width:0%;
+  height:2px;
+
+  background:#ff5c8a;
+
+  transition:0.3s ease;
+}
+
+.nav-links a:hover{
+  color:#ff5c8a;
+}
+
+.nav-links a:hover::after{
+  width:100%;
+}
+html{
+  scroll-behavior:smooth;
+}
+.contact-info svg{
+  color: #ff6fa5;
+  font-size:2rem;
+}
+
+.logo-img{
+  height: 75px;
+  width:auto;
+  object-fit:contain;
+}
